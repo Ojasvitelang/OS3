@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(tree:*)",
+      "Bash(uvicorn:*)",
+      "Bash(lsof:*)",
+      "Bash(pip3 install:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}

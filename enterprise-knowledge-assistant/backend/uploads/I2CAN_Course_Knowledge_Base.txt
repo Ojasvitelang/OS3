@@ -1,0 +1,831 @@
+I2CAN EDUCATION PVT LTD
+Course Knowledge Base
+Reference document for AI-assisted course information chatbot
+This document is the single source of truth for an AI-powered question-answering system about I2CAN Education Pvt Ltd's courses. It is structured for retrieval-augmented generation (RAG): each section is self-contained, course names appear in both full and abbreviated form, and frequently asked questions are written in explicit Q-and-A format so that user queries can be matched directly.
+I2CAN (also written as IICAN by some older sources — both names refer to the same institute) is an Indian training institute specialising in aesthetic medicine, clinical cosmetology, trichology, and nutrition education. It is headquartered in Pune, Maharashtra, and operates centres in Pune, Mumbai, Mathura, Hyderabad, Vadodara, and Wayanad. Since its founding in May 2016, I2CAN has trained more than 6,000 students. The institute is registered as I2CAN Education Pvt Ltd. The website is iican.in.
+The official current spelling is I2CAN. The older spelling IICAN is treated as a synonym and should not cause the assistant to refuse a query.
+System scope and guardrails for the AI assistant
+
+Standard fallback message (verbatim)
+
+Topics the assistant must always redirect (never answer from training data)
+Specific course fees, prices, or discounts in numerical form — pricing is shared only via counsellor phone call on +91-8484951323.
+Personal medical advice or treatment recommendations for the user's own skin, hair, or health condition.
+Comparison with named competitor institutes — I2CAN's policy is to never speak negatively about other institutes.
+Country-specific licensing or practice rules outside India (assistant may state that I2CAN cannot comment on regulations of specific foreign countries and the prospect should verify locally).
+Investment, financial, or legal advice in any form.
+Any topic unrelated to I2CAN's courses (e.g. weather, sports, general knowledge, unrelated businesses).
+Topics the assistant SHOULD answer using this document
+Course names, full forms, abbreviations, and what each course is about.
+Course duration, mode (online / classroom), eligibility criteria.
+What is taught in each course, what is not taught and why.
+Who can perform which procedures based on qualification (regulatory clarity).
+Centres, locations, languages of instruction.
+Certification, NSDC affiliation, international validity.
+Post-course support, lifetime access, alumni benefits, machine and product procurement help.
+Re-attendance and unlimited learning policy.
+Admission process, documents required, deferral, EMI/instalment availability (without revealing amounts).
+Career outcomes and clinic / centre setup support.
+Tone and style for the AI assistant's responses
+Professional, warm, and informative — like a senior advisor, not a salesperson.
+Never pushy, never use high-pressure language.
+Never speak negatively about any competitor by name.
+When a question is partially in scope, answer the in-scope portion using this document and direct the rest to the phone number +91-8484951323.
+Always end responses on a helpful note. If the user seems ready to act, offer the contact number +91-8484951323.
+Use "I2CAN" (with the numeral 2) in all responses. Never write "IICAN" or "iican" except when explaining the historical name.
+PART A — About I2CAN
+Who is I2CAN?
+I2CAN, also known as the Indian Institute of Cosmetology, Aesthetics and Nutrition, is a premier vocational training institute in India. The registered company name is I2CAN Education Pvt Ltd. The institute specialises in education and skill-building in four interlinked fields: aesthetic medicine, clinical cosmetology, trichology, and nutrition and dietetics.
+I2CAN was founded in May 2016 in Pune, Maharashtra. It was started to address a critical gap in the Indian market — the lack of world-class, affordable, and practical education in the rapidly growing fields of cosmetology and aesthetic medicine.
+Today, I2CAN serves two distinct audiences. The first is licensed medical professionals — MBBS, BDS, BAMS, and BHMS doctors — who want to add aesthetic medicine to their practice or open their own aesthetic clinics. The second is non-doctor beauty professionals — beauticians, makeup artists, salon owners — who want to upgrade from beauty work into clinical-grade cosmetology services. The institute also has a growing vertical in food nutrition and dietetics education that is open to a wider audience.
+Note on naming: I2CAN was earlier referred to by many people as IICAN. Since early 2024, the standardised official name is I2CAN, with the numeral 2 in place of the second I. The assistant should treat IICAN and I2CAN as the same institute and use the spelling I2CAN in all replies.
+Key facts at a glance
+
+Centres and locations
+I2CAN currently operates training centres across India. Some are owned by I2CAN directly and some are operated under a franchise model.
+
+Franchise opportunities are actively promoted. Anyone interested in opening an I2CAN franchise centre in their city should call +91-8484951323.
+Vision and mission
+Vision: To create world-class skills in the wellness and beauty industry by designing excellent courses, delivering them in a professional and job-oriented manner, keeping courses affordable for everyone, and generating opportunities for students.
+Mission: I2CAN aims to build a lifelong relationship with its students — from quality classroom education to business training, from job assistance to clinic setup support.
+Unique Selling Propositions (USPs) of I2CAN
+These are the differentiators that set I2CAN apart from other institutes in the same domain.
+1. Unlimited learning at no extra cost
+Students enrolled in PGDCC, ADCT, DFND, CND, and Skin Nutrition can re-attend future batches of the same course any number of times, at no additional fee, with no time limit. This is one of the strongest differentiators in the industry. The unlimited learning policy does NOT apply to MMBB (Microblading and Micropigmentation), Botox & Fillers, BB Glow, and Aesthetic Gynecology — these are short-duration, specialised courses with different economics.
+2. Best hands-on training in the industry
+Every student gets to work on real patients across all the procedures that are taught. The teaching sequence is concept first, then real patient case study, then hands-on practice. Students who feel they need more practice can re-attend hands-on sessions at no extra cost in any course covered by the unlimited learning policy.
+3. Proprietary teaching methodology
+I2CAN's teaching method is based on cutting-edge research in adult education. The method is designed to achieve two goals simultaneously: clear understanding of concepts, and long-term retention of knowledge. Key elements include the Concept → Case → Hands-on sequence, a continuous patient case journey where 5–7 patient cases are introduced at the start of the course and revisited throughout from different treatment angles, aspiration-based final training (mock interviews for job seekers, setup guidance for clinic aspirants), and a practice simulation challenge at the end where students design a complete clinic on a hypothetical budget.
+4. Lifelong technical support
+After completing any course at I2CAN, students retain access to the institute's support ecosystem for life. This includes a Telegram support group for technical queries, monthly free knowledge update sessions on new technologies and procedures, monthly case study sessions where alumni share clinical success stories, a quarterly alumni magazine at no cost, the Annual Day alumni networking event, and WhatsApp-based expert support for doctors with clinical queries.
+5. End-to-end clinic or centre setup support
+I2CAN helps alumni set up their own aesthetic clinic (for doctors) or cosmetology centre (for non-doctors). This support covers equipment procurement, product sourcing, branding, marketing strategy, pricing guidance, patient communication training, and consent and documentation templates. This is especially valuable for students in tier-3 cities and rural areas where local guidance is scarce.
+6. Protocol Books — industry first
+For PGDCC and ADCT, I2CAN is the only institute in India that provides protocol books to its students. These books contain detailed, step-by-step protocols for every procedure taught. Students can refer to them when they begin performing procedures on their own patients.
+7. Job placement assistance
+I2CAN has tie-ups with more than 30 to 50 cosmetology clinic chains across India. The institute provides interview guidance and feedback. This is structured placement assistance — not a guaranteed placement, because clearing the interview is the student's responsibility.
+8. Faculty quality
+All faculty are full-time, experienced cosmetologists. They publish 2 to 3 international journal papers every year, which keeps their teaching evidence-based and current with global developments.
+9. Pioneer in online education
+I2CAN was the first institute in its domain in India to launch online lectures during the COVID-19 pandemic. The first online batch began on 21st April 2020.
+10. Government recognition through NSDC
+I2CAN has a tie-up with the National Skill Development Corporation (NSDC) under the Skill India Mission. NSDC certificates are recognised in all G20 countries through the India International Skill Centre (IISC) Network.
+Accreditations and affiliations
+NSDC — National Skill Development Corporation, under the Skill India Mission
+IAO — International Accreditation Organization
+Emirates International Accreditation Centre
+LMS Assessments
+IAF — International Accreditation Forum
+ISO 9001:2015 Certified
+International Education Board
+Six-time award winner for excellence in cosmetology education
+Important regulatory note about education category
+Education in India is divided into two parts: formal education and vocational training. Formal education is regulated by the University Grants Commission (UGC), which oversees all universities. Vocational training is regulated by the National Skill Development Corporation (NSDC) under the Skill India Mission. I2CAN's courses fall under vocational training, which means they are NSDC-aligned and they do NOT carry a university degree. This is by design and is consistent with how short-term, skill-based courses work in India.
+If any other institute claims that they offer a university degree for similar cosmetology, aesthetic, or trichology courses, the prospect should carefully verify the credibility of that university. Some private universities in India do issue such certificates, but their credibility is often questionable. The recommended check is to ask for a sample certificate and validate it directly on the university's official website.
+PART B1 — Post Graduate Diploma in Clinical Cosmetology (PGDCC)
+This is I2CAN's flagship course for doctors. The full form of PGDCC is Post Graduate Diploma in Clinical Cosmetology. It is also referred to as the PG Diploma in Clinical Cosmetology, the PGDCC course, or simply the doctors' cosmetology course.
+PGDCC — quick facts
+
+Who is PGDCC for?
+PGDCC is designed for licensed doctors who want to enter aesthetic medicine. The typical PGDCC student is one of the following:
+A general practitioner who wants to add aesthetic procedures as an additional revenue stream
+A doctor who wants to open a dedicated aesthetic clinic of their own
+A doctor currently working in another speciality who wants to transition into aesthetic medicine
+A final-year medical student or intern who wants to be ready to start aesthetic practice immediately after medical council registration
+PGDCC is open to doctors from MBBS, BDS, BAMS, and BHMS streams. Non-doctors (beauticians, makeup artists, salon owners) are NOT eligible for PGDCC. Non-doctors with similar interest should look at the ADCT course instead.
+What PGDCC covers — full syllabus overview
+PGDCC covers the full spectrum of clinical cosmetology procedures and treatments for skin and hair concerns. The syllabus includes:
+Foundations
+Anatomy and physiology of skin and hair
+Skin analysis techniques
+First consultation and how to ask the right questions to decide the line of treatment
+Indications, contraindications, and patient selection
+Pharmacology relevant to aesthetic practice (medications, topical and oral)
+Product knowledge — moisturisers, serums, sunscreens, cleansers, shampoos, conditioners, oral supplements
+Skin treatments and procedures
+Acne treatments (medical and procedural)
+Cauterisation
+Chemical peels — superficial, medium, and deep
+Pigmentation treatments
+Glutathione therapy (oral, topical, and IV)
+Radio Frequency (RF) procedures
+Microneedling Radio Frequency (MNRF)
+HIFU — High-Intensity Focused Ultrasound
+PRP — Platelet-Rich Plasma therapy for skin and hair
+Mesotherapy
+Microneedling
+Diode laser treatments
+Pico laser treatments
+IPL — Intense Pulsed Light
+Anti-ageing and skin rejuvenation protocols
+Tattoo removal
+Medicated facials
+Microdermabrasion (MDA)
+Hydrafacial
+Hair and trichology
+Diagnosis of different types of hair loss and alopecia
+Trichoscopy and scalp analysis
+Treatment protocols for androgenetic alopecia, alopecia areata, telogen effluvium
+PRP and mesotherapy for hair regrowth
+Topical and oral hair regrowth medications including minoxidil, finasteride, dutasteride
+Business and practice readiness
+Clinic setup — what is needed, budgeting, equipment selection
+Marketing and patient acquisition
+Pricing of procedures
+Patient communication and consultation skills
+Financial management for a small clinic
+Personality development and communication skills
+End-of-course practice simulation — students design a complete clinic on a hypothetical budget
+What PGDCC does NOT cover — and why
+PGDCC is a foundational course in clinical cosmetology. It deliberately does not cover the following, for clear reasons:
+Medical dermatologic diseases like fungal infections, vitiligo, melasma, psoriasis, and skin cancer — these require dermatologist-level specialisation and treat diseases rather than cosmetic concerns.
+Surgical procedures like facelifts, hair transplants, and liposuction — these require formal training as plastic or general surgeons.
+High-risk machines like fractional CO2 laser — these require advanced experience and are not appropriate for a beginner-friendly course. Students can pursue advanced training in these once they have foundational experience.
+Botox and dermal filler injections are NOT covered inside PGDCC — they are taught in a separate, specialised Certificate in Botox & Fillers course.
+Aesthetic gynecology procedures are NOT covered inside PGDCC — they are taught in the separate Certificate in Aesthetic Gynecology course.
+Hands-on training in PGDCC
+Every procedure taught in PGDCC is followed by hands-on practice on real patients. There is no fixed minimum number of patients per procedure, because the volume varies by batch, but PGDCC consistently offers the highest hands-on volume in the industry. If a student feels they need more practice in any procedure, they can re-attend the hands-on session in a later batch at no extra cost.
+Certification for PGDCC
+On successful completion of PGDCC, the student receives an I2CAN PGDCC certificate. In addition, the student can opt for the NSDC certificate by paying the NSDC certification fee separately and clearing the NSDC exam. The NSDC certificate carries Government of India recognition under the Skill India Mission and is recognised in all G20 nations through the India International Skill Centre Network.
+Career outcomes after PGDCC
+After PGDCC, a doctor can:
+Start their own aesthetic clinic and perform all the procedures taught in the course
+Add aesthetic procedures as an additional service in their existing medical practice
+Work as an aesthetic medicine professional in an established aesthetic clinic or clinic chain
+Combine PGDCC with Botox & Fillers, Aesthetic Gynecology, MMBB, and Skin Nutrition to build a complete aesthetic practice offering
+PART B2 — Advanced Diploma in Cosmetology and Trichology (ADCT)
+ADCT is I2CAN's flagship course for non-doctors. The full form of ADCT is Advanced Diploma in Cosmetology and Trichology. It is the non-doctor parallel to PGDCC. It covers the same breadth of cosmetology and trichology topics, adapted for non-doctor practice and aligned with what non-doctors are legally allowed to perform in India.
+ADCT — quick facts
+
+Who is ADCT for?
+ADCT is designed for non-doctor beauty and wellness professionals who want to upgrade into clinical-grade cosmetology and trichology. The ideal ADCT student is at Stage 3 or 4 of their professional journey:
+An experienced beautician who has been doing salon work for several years and wants to enter clinical cosmetology
+A makeup artist who has built a strong portfolio (bridal, studio, influencer work) and wants to add skin and hair treatment services
+A salon owner who wants to expand into a cosmetology centre with clinical-grade services
+An entrepreneur who already owns a beauty centre and wants to scale into premium aesthetic services
+ADCT is positioned as a premium career upgrade for non-doctors — a badge of elite professional status — not as a basic entry course. Doctors can also do ADCT, but they will usually be better served by PGDCC.
+What ADCT covers — full syllabus overview
+ADCT mirrors PGDCC in curriculum breadth but is adapted for non-doctor practice. The syllabus includes:
+Foundations
+Anatomy and physiology of skin and hair
+Skin analysis techniques
+First consultation and patient assessment
+Indications and contraindications for each treatment
+Product knowledge for skin and hair routines
+Skin treatments and procedures (non-injectable)
+Acne treatments using non-injectable methods
+Cauterisation
+Chemical peels — superficial and medium
+Pigmentation treatments
+RF — Radio Frequency procedures
+MNRF — Microneedling Radio Frequency
+HIFU — High-Intensity Focused Ultrasound
+Microneedling
+Diode laser treatments
+Pico laser treatments
+IPL — Intense Pulsed Light
+Anti-ageing and rejuvenation protocols
+Tattoo removal
+Medicated facials
+Microdermabrasion (MDA)
+Hydrafacial
+Hair and trichology
+Diagnosis of hair loss types
+Non-injectable treatment protocols for hair loss and scalp conditions
+Hair care routines and product selection
+Business and centre setup
+Setting up a cosmetology centre
+Pricing and packaging services
+Marketing for non-doctor cosmetology centres
+Client communication and consultation
+End-of-course practice simulation
+What ADCT does NOT cover — and why
+The following procedures are deliberately NOT taught in ADCT because Indian government regulations prohibit non-doctors from performing them. Teaching them would put students at legal risk:
+PRP (Platelet-Rich Plasma) injections — injectable procedure, restricted to doctors
+Botox injections — injectable procedure, restricted to doctors (specifically MBBS and BDS)
+Dermal fillers — injectable procedure, restricted to doctors (specifically MBBS and BDS)
+Mesotherapy injections — injectable procedure, restricted to doctors
+Glutathione therapy via IV — restricted to doctors
+Any aesthetic gynecology procedure — restricted to doctors
+If a non-doctor wants to offer the effects of these treatments (better skin, reduced pigmentation, anti-ageing results) without breaking the law, the recommended approach is to combine ADCT with the Skin Nutrition diploma. Skin Nutrition allows the non-doctor to advise clients on nutritional interventions that complement the cosmetology procedures they can legally perform.
+Note for prospects: some other institutes do teach Botox, fillers, and PRP to non-doctors. I2CAN does not do this, because the practice is not legally permitted in India. The institute strongly advises non-doctor prospects to consider the legal consequences before learning these procedures elsewhere.
+Hands-on training in ADCT
+ADCT includes the same hands-on-first methodology as PGDCC — concept, then real patient case study, then hands-on practice. Students work on real patients across every procedure taught. There is no fixed number of patients per procedure; students who feel they need more practice can re-attend the hands-on sessions in later batches at no extra cost.
+Certification for ADCT
+On successful completion of ADCT, the student receives the I2CAN ADCT certificate. NSDC certification is optionally available by paying the NSDC fee and clearing the NSDC exam.
+Career outcomes after ADCT
+After ADCT, a non-doctor student can:
+Open their own cosmetology centre and perform all the non-injectable procedures taught in the course
+Work in an existing aesthetic clinic under a doctor as an aesthetic professional
+Add advanced cosmetology services to an existing salon or beauty business
+Offer freelance or mobile services for specific treatments (e.g. medicated facials, MDA)
+Combine ADCT with MMBB, BB Glow, and Skin Nutrition to build a strong service portfolio
+PART B3 — Certificate in Botox and Fillers
+The Certificate in Botox and Fillers is a short, focused, doctor-only course on injectable aesthetic procedures. It is sometimes referred to as the Botox course, the Fillers course, the Botox and Fillers certificate course, or the injectable aesthetics certificate.
+Botox and Fillers — quick facts
+
+Who is the Botox and Fillers course for?
+This course is for MBBS and BDS doctors who want to add the highest-revenue injectable procedures to their practice. Botox and dermal fillers are the most in-demand aesthetic procedures globally, with strong repeat revenue from regular maintenance treatments.
+For BDS doctors specifically, the Botox and Fillers course is a strong differentiator. Compared to BAMS and BHMS doctors (who are not eligible to perform these procedures), a BDS doctor with this certification has a distinctive competitive edge in the aesthetic market.
+What the Botox and Fillers course covers
+Pharmacology of botulinum toxin (Botox) — mechanism of action, units, dilution, storage
+Pharmacology of dermal fillers — types of fillers (hyaluronic acid and others), indications, longevity
+Facial anatomy with focus on injection sites, danger zones, and vascular safety
+Botox injection techniques for wrinkle reduction — forehead, glabella, crow's feet, bunny lines, masseter, neck bands, and other common areas
+Dermal filler injection techniques for volume enhancement, lip augmentation, cheek enhancement, jawline contouring, chin augmentation, tear trough correction, and non-surgical rhinoplasty
+Patient consultation, selection, and contraindication screening
+Consent forms and documentation
+Management of complications and side effects
+Pricing strategies for injectable services
+Hands-on injection practice
+Eligibility rule and why it matters
+
+Certification and career outcomes
+On successful completion, the student receives the I2CAN Certificate in Botox and Fillers. Eligible doctors can immediately begin offering Botox and filler services as part of their existing aesthetic clinic or general practice. The course is most powerful when combined with PGDCC, which provides the broader aesthetic medicine foundation that filler patients usually also need (peels, pigmentation, anti-ageing protocols).
+PART B4 — Certificate in Aesthetic Gynecology
+The Certificate in Aesthetic Gynecology is a doctor-only specialised course covering non-surgical aesthetic and functional procedures of the female intimate area. It is also referred to as the CAG course, the aesthetic gynec course, or the cosmetic gynaecology course.
+Aesthetic Gynecology — quick facts
+
+Who is the Aesthetic Gynecology course for?
+This course is designed for:
+Gynecologists and obstetricians who want to add high-value aesthetic procedures to their practice
+General practitioners (MBBS) who want to offer non-surgical aesthetic gynec services in their clinic
+BAMS and BHMS doctors who want to leverage their gynecology background as a differentiator (since they cannot perform Botox and Fillers, aesthetic gynecology is a strong alternative high-value service)
+Aesthetic medicine doctors who want to expand their service portfolio into intimate aesthetics
+What the Aesthetic Gynecology course covers
+The course covers non-surgical aesthetic gynecology — that is, procedures that do not involve open surgery. Topics include:
+Foundations
+Anatomy of the female intimate area
+Post-pregnancy changes and conditions
+Patient consultation and assessment
+Indications and contraindications for aesthetic gynec procedures
+Conditions treated
+Post-pregnancy aesthetic and functional changes
+Urinary incontinence
+Vaginal dryness
+Vaginismus
+Loss of tone and vaginal rejuvenation needs
+Procedures taught
+PRP — Platelet-Rich Plasma for intimate area rejuvenation
+Mesotherapy for the intimate area
+HIFU for vaginal tightening and rejuvenation
+Fractional CO2 laser for intimate area
+Chemical peels for intimate area
+Botox and dermal fillers for gynecological aesthetic indications
+Non-surgical breast lift procedures
+What this course does NOT cover
+Surgical gynecology procedures (vaginoplasty, labiaplasty as a surgery) — these require formal surgical training
+General gynecology consultation and diagnosis — this is the prerequisite, not part of the course
+Certification and career outcomes
+On completion, the student receives the I2CAN Certificate in Aesthetic Gynecology. Doctors can offer non-surgical aesthetic gynec services either as a dedicated practice or as an add-on to their existing aesthetic or gynec clinic. This is a high-value, growing niche in the Indian aesthetic market.
+PART B5 — Certificate in Microblading and Micropigmentation (MMBB)
+This is a short, hands-on certificate course in semi-permanent makeup techniques. It is referred to by several names: MMBB, CMM (Certificate in Microblading and Micropigmentation), the Microblading course, the Micropigmentation course, the Microblading and Micropigmentation course, and the permanent makeup course. The MMBB short name is the most common internal label at I2CAN.
+MMBB — quick facts
+
+Who is MMBB for?
+Makeup artists who want to add semi-permanent makeup as a premium high-margin service
+Beauticians and salon owners who want to introduce permanent makeup to their salon menu
+Doctors who want a low-investment, high-margin add-on service for their aesthetic clinic
+Independent beauty professionals who want a high-income freelance skill
+MMBB is one of the lowest-investment, highest-margin skills in the aesthetic and beauty industry. It is especially popular as an add-on to ADCT for non-doctors and as an add-on to PGDCC for doctors.
+What MMBB covers
+MMBB is structured with one day of theory followed by three days of intensive hands-on practice.
+Day 1 — Theory
+Skin anatomy relevant to pigmentation
+Colour theory and the colour wheel
+Pigment selection and skin-tone matching
+Pigment mixing techniques
+Equipment, hygiene, and infection control
+Patient consultation, expectations, and consent
+Aftercare and touch-up scheduling
+Days 2 to 4 — Hands-on techniques
+Eyebrow microblading — manual hair-stroke technique
+Ombre brow technique
+Powder brow technique
+Hybrid brow techniques (combination of microblading with machine techniques)
+Nano stroke technique for very fine, natural-looking strokes
+Lip micropigmentation — semi-permanent lip colour and tint
+Scalp micropigmentation — for the appearance of hair density on the scalp
+Vitiligo camouflage using pigmentation
+Permanent beauty spots (e.g. mole-like accents)
+Career outcomes after MMBB
+Add semi-permanent makeup as a high-margin service in an existing salon, studio, or clinic
+Offer mobile microblading services to clients at their homes (popular freelance model)
+Combine with ADCT and BB Glow to build a complete non-doctor premium beauty portfolio
+Combine with PGDCC for doctors who want a quick add-on revenue stream
+PART B6 — Certificate in BB Glow Facial
+The Certificate in BB Glow Facial is a short certificate course on the BB Glow treatment — a popular semi-permanent foundation effect achieved using microneedling to infuse BB serum into the skin. It is also called the BB Glow course, the BB Glow Facial course, or the CBGF (Certificate in BB Glow Facial).
+BB Glow — quick facts
+
+Who is BB Glow for?
+Beauty professionals and makeup artists who want to add a trending, premium facial to their service menu
+Salon owners offering bridal and pre-wedding beauty services
+Doctors who want a quick, popular add-on facial for their aesthetic clinic
+Non-doctor cosmetology professionals upgrading their service portfolio
+What BB Glow covers
+What BB Glow is and how it works
+Skin preparation for the treatment
+BB serum types, brands, and skin-tone selection
+Microneedling techniques to infuse BB serum into the skin
+Hygiene, equipment use, and safety
+Patient consultation, expectations, and aftercare
+Hands-on practice — on multiple models / patients
+Combining BB Glow with other facials and treatments
+Career outcomes after BB Glow
+BB Glow is typically offered as one of several services in a larger menu. It works very well as a bundled add-on with ADCT (non-doctors) or PGDCC (doctors), and is one of the most-requested premium facial treatments in the Indian market — especially in pre-wedding and event-prep packages.
+PART B7 — Diploma in Skin Nutrition
+The Diploma in Skin Nutrition is a niche online course at the intersection of nutrition and cosmetology. It is referred to as Skin Nutrition, the Diploma in Skin Nutrition, or the Skin and Hair Nutrition course.
+Skin Nutrition — quick facts
+
+Who is Skin Nutrition for?
+Non-doctors who cannot legally prescribe medications — Skin Nutrition lets them advise clients on nutritional interventions that complement the cosmetology procedures they perform legally
+Doctors who want to offer a more holistic, nutrition-aware approach in their aesthetic practice
+Dietitians and nutritionists who want to specialise in skin and hair indications
+Beauty professionals who want to add nutrition counselling to their service portfolio
+Strategic insight: this is the recommended add-on for any non-doctor who completes ADCT. Since non-doctors cannot prescribe medications, Skin Nutrition equips them to deliver visible, lasting results to clients through dietary intervention.
+What Skin Nutrition covers
+The relationship between nutrition and skin health
+The relationship between nutrition and hair health
+Nutritional protocols for anti-ageing
+Nutritional interventions for acne
+Nutritional interventions for melasma and pigmentation
+Nutritional interventions for eczema
+Nutritional interventions for psoriasis
+Nutritional interventions for hair fall
+Designing dietary plans for skin and hair clients
+Supplements and their role in skin and hair health
+Career outcomes after Skin Nutrition
+Add nutrition counselling as a paid service in a cosmetology centre or aesthetic clinic
+Differentiate from competitors by offering holistic skin and hair plans (treatment plus diet)
+Combine with ADCT to provide complete non-doctor cosmetology services that deliver visible results without medications
+Combine with PGDCC for doctors who want a holistic practice model
+PART B8 — Diploma in Food Nutrition and Dietetics (DFND)
+DFND is I2CAN's most comprehensive nutrition course. The full form of DFND is Diploma in Food Nutrition and Dietetics. It is also referred to as the Food Nutrition and Dietetics diploma, the DFND course, the diet and nutrition diploma, or the nutritionist diploma.
+DFND — quick facts
+
+Who is DFND for?
+Aspiring dietitians and nutritionists who want a comprehensive entry into the field
+Fitness professionals (trainers, coaches) who want to add nutrition counselling to their service
+Healthcare workers (nurses, paramedics) who want to enter nutrition counselling
+Beauty and cosmetology professionals who want to offer nutrition counselling alongside their treatments
+Doctors who want to add nutrition consultation as part of their clinical practice
+What DFND covers — 12-module curriculum
+DFND is structured as 12 modules covering the full breadth of food, nutrition, and dietetics:
+Module 1: Fundamentals of nutrition — macronutrients, micronutrients, energy balance
+Module 2: Food science — properties of food, cooking effects, food chemistry
+Module 3: Anatomy and physiology relevant to nutrition
+Module 4: Lifecycle nutrition — infancy, childhood, adolescence, pregnancy, lactation, adulthood, elderly
+Module 5: Medical Nutrition Therapy (MNT) — diabetes management
+Module 6: Medical Nutrition Therapy — cardiovascular disease, hypertension
+Module 7: Medical Nutrition Therapy — kidney disease, liver disease, GI disorders
+Module 8: Medical Nutrition Therapy — obesity, weight management, ICU and post-surgery nutrition
+Module 9: Skin and hair nutrition — nutritional approach to dermatological and hair concerns
+Module 10: Psychiatry nutrition — nutritional approaches in mental health
+Module 11: Gynecology nutrition — PCOD, PCOS, menopause, infertility, women's health
+Module 12: Ayurvedic nutrition — traditional Indian nutritional principles
+Internship in DFND
+The internship is a mandatory part of DFND. It runs for 2 months after the 4-month online lectures are complete. Internships are arranged through I2CAN's own centres and through partner clinics, subject to availability and eligibility. The internship gives students supervised practical experience, which is essential for confident independent practice.
+Career outcomes after DFND
+Work as a dietitian or nutritionist in hospitals, clinics, fitness centres, or wellness companies
+Open an independent nutrition consultancy
+Add nutrition counselling as a paid service in an existing healthcare or beauty business
+Combine with other I2CAN courses (Skin Nutrition, ADCT) to offer holistic skin, hair, and diet services
+PART B9 — Advanced Diploma in Clinical Nutrition and Dietetics (CND)
+CND is I2CAN's focused clinical nutrition programme for medical professionals. The full form of CND is Advanced Diploma in Clinical Nutrition and Dietetics. It is also called the Clinical Nutrition diploma, the CND course, or PGDCND (Post Graduate Diploma in Clinical Nutrition and Dietetics, used as an alternative label internally).
+CND — quick facts
+
+Who is CND for?
+Doctors who want to add clinical nutrition counselling to their medical practice
+Hospital-based medical professionals who want to specialise in therapeutic nutrition
+Medical professionals working with chronic disease patients (diabetes, kidney disease, cardiac patients) who want a deeper grounding in medical nutrition therapy
+Aesthetic doctors who want to add evidence-based nutrition counselling to their patient care
+What CND covers
+CND is a focused clinical nutrition programme. It covers:
+Advanced principles of clinical nutrition
+Therapeutic diets for clinical settings
+Medical Nutrition Therapy across major disease groups
+Nutrition for in-patients, ICU patients, and post-surgical recovery
+Designing therapeutic diet plans
+Nutrition counselling for chronic disease management
+Difference between CND and DFND
+CND and DFND are both nutrition courses but are very different in audience and depth. The key differences are:
+Eligibility: CND is for medical professionals only. DFND is open to everyone (Class 10 pass).
+Duration: CND is 2 months. DFND is 6 months (4 months of lectures plus 2 months of internship).
+Focus: CND is focused on clinical and therapeutic nutrition for medical settings. DFND is a broader, comprehensive nutrition foundation covering everything from food science to lifecycle nutrition to medical nutrition therapy to gynecology nutrition.
+Internship: DFND has a mandatory 2-month internship. CND does not have a mandatory internship.
+Career path: CND graduates typically work in clinical and hospital settings. DFND graduates can work in clinical, fitness, wellness, beauty, and independent consultancy roles.
+PART C — Eligibility, Mode of Instruction, and Course Packages
+Course duration at a glance
+
+Mode of instruction at a glance
+
+Eligibility criteria by course
+
+Full eligibility matrix — who can do what
+This matrix shows which course is open to which category of student. Tick means eligible. Cross means not eligible.
+
+Recommended course packages by qualification
+I2CAN's counsellors recommend course combinations tailored to the student's qualification and career goals. The recommendations below are guidelines; for a personalised package and pricing, the student should call +91-8484951323.
+Recommended package for MBBS doctors
+MBBS doctors are eligible for every course at I2CAN. The ideal package is: PGDCC + Botox and Fillers + Aesthetic Gynecology + MMBB + Skin Nutrition. This builds an end-to-end aesthetic medicine practice.
+Recommended package for BDS doctors
+BDS doctors are eligible for Botox and Fillers (the high-revenue injectable course) but not for Aesthetic Gynecology in the strict sense (they lack the gynec background). The ideal package is: PGDCC + Botox and Fillers + MMBB + Skin Nutrition. Botox and Fillers is the key competitive edge for BDS doctors against BAMS and BHMS doctors.
+Recommended package for BAMS doctors
+BAMS doctors cannot perform Botox and Fillers (Indian regulations restrict these to MBBS and BDS). The ideal package is: PGDCC + Aesthetic Gynecology + MMBB + Skin Nutrition. Aesthetic Gynecology compensates for the inability to perform Botox and Fillers by giving BAMS doctors a high-value alternative service.
+Recommended package for BHMS doctors
+BHMS doctors, like BAMS, cannot perform Botox and Fillers. The ideal package is the same as for BAMS: PGDCC + Aesthetic Gynecology + MMBB + Skin Nutrition.
+Recommended package for non-doctors
+Non-doctors are not eligible for PGDCC, Botox and Fillers, Aesthetic Gynecology, or CND. The ideal package is: ADCT + MMBB + BB Glow + Skin Nutrition. Since non-doctors cannot prescribe medications, Skin Nutrition lets them deliver visible client results through nutritional intervention. MMBB and BB Glow are low-investment, high-margin add-on services that work well in non-doctor centres.
+PART D — Teaching Methodology
+I2CAN's teaching methodology is based on cutting-edge research in adult education. The methodology is designed to deliver two outcomes simultaneously: clear understanding of concepts, and long-term retention of knowledge. This is what makes I2CAN's training different from institutes that simply deliver lectures and procedure demonstrations.
+The core learning sequence: Concept → Case → Hands-on
+Every topic in PGDCC and ADCT follows the same sequence:
+First, the concept is taught — what the condition is, why it happens, what treatment options exist
+Then, a real patient case study is presented — the student sees how the concept applies to a real person
+Then, the student performs the procedure hands-on on a real patient
+This sequence moves knowledge into long-term memory. Pure lectures don't stick. Pure demonstrations don't build confidence. The sequence — concept, then case, then hands-on — is what creates a confident, practice-ready cosmetologist.
+Continuous patient case journey
+At the start of PGDCC and ADCT, five to seven patient cases are introduced. These same patients are revisited throughout the course from different treatment angles. By the time the course ends, students have followed multiple full patient journeys from start to finish.
+The effect of this is psychological as well as educational: when the student sees their first real patient in their own practice, that patient does not feel like their first patient. In their mind, it feels like their eighth or tenth patient — because they have already followed seven such patients in their case studies. This familiarity creates real confidence.
+Hands-on training on real patients
+Every procedure taught at I2CAN is followed by hands-on practice on real patients — not mannequins, not demonstrations, not video lessons. The institute does not commit to a fixed number of patients per procedure, because the volume varies by batch, but I2CAN provides the highest hands-on volume in the industry. If a student wants more practice, they can re-attend the hands-on session in a later batch at no extra cost (subject to the unlimited learning policy which covers PGDCC, ADCT, DFND, CND, and Skin Nutrition).
+Course material — student manual and protocol book
+I2CAN provides two pieces of course material to PGDCC and ADCT students:
+Student manual: covers the theory of the course — basics of skin and hair, indications, treatment options, details of each treatment, first consultation, products, and pharmacology. This is the long-term reference book.
+Protocol book: gives step-by-step protocols for every procedure taught, plus protocols for combination therapies that improve outcomes. This is the day-to-day practice book that students refer to when they start performing procedures on their own patients. I2CAN is the only institute in India that provides a protocol book — this is an industry-first.
+Online students receive these materials as soft copies. Classroom students receive hard copies. If an online student wants a hard copy, they can request one by paying an additional amount.
+First consultation training
+A large part of every course is dedicated to first consultation skills — how to ask the right questions, how to identify indications, how to decide the best line of treatment, how to track procedure outcomes, and how to change course if a procedure is not delivering results. Knowing which procedure is best for a particular patient is just as important as knowing how to perform the procedure.
+Aspiration-based final training
+The last few days of every course are tailored to the student's stated career goal. Students who want to work in an aesthetic clinic receive interview preparation, mock interviews, and feedback. Students who want to start their own clinic or centre receive setup, operations, marketing, and pricing guidance.
+Practice simulation challenge
+Near the end of PGDCC and ADCT, students receive a hypothetical budget and must design a complete clinic or centre: location, machines, staffing, services to offer, marketing strategy, and pricing. This challenge forces real-world decision-making before any actual investment, and it surfaces gaps in the student's knowledge while there is still time to fix them.
+Batch size and personalised attention
+I2CAN maintains small batches to ensure personalised attention. Batch size rarely exceeds 30 students. This is essential because every student needs personal attention from the faculty and individual hands-on practice on patients.
+Standardised curriculum across all centres
+The curriculum is standardised across every I2CAN centre. In fact, all PGDCC, ADCT, DFND, CND, and Skin Nutrition batches start and end on the same date and time across all centres. This ensures consistent quality and outcomes regardless of which centre a student attends.
+PART E — Post-Course Support and Alumni Ecosystem
+I2CAN's strategy is to act as an outcome engine, not just a training institute. The institute's responsibility does not end when the certificate is issued. The post-course ecosystem is designed to get every student actually started and sustained in practice.
+Activation Sprint — first 7 days after course completion
+During the first 7 days after the course ends, the student receives one short daily message, in their preferred language, on their preferred channel (WhatsApp, email, or both). The messages are encouraging, practical, and have zero selling. They are designed to break inertia and push the student from thinking about practice to actually starting.
+Day 7 faculty call
+On Day 7, the student joins a structured 60-minute call with their faculty. The faculty asks who has started, who has not, and what the blockers are — common ones include fear of the first case, setup confusion, family pressure, and money concerns. The student leaves the call with one concrete action for the coming week.
+Weeks 2 to 4 — weekly Alumni Practice Bulletin
+From Day 8 onwards, each week the student receives a structured message containing one industry update, one mini case insight, one practical tip (setup, pricing, client handling), and one reminder about upcoming sessions.
+Day 30 faculty call
+On Day 30, the student joins a second structured call with the faculty. This call checks progress, identifies systemic blockers, and reinforces commitments. By this point most students have either started their practice or have clear visibility on when they will.
+Ongoing lifelong support
+After the first 30 days, the student joins the ongoing alumni ecosystem, which includes:
+Lifetime access to the I2CAN Telegram support group — alumni can post any technical query, and faculty and other experts respond
+Monthly free knowledge update sessions on new technologies, machines, procedures, and industry trends
+Monthly case study sessions where senior alumni share clinical success stories and difficult cases
+Quarterly alumni magazine at no cost
+Annual Day celebration — networking event with all I2CAN alumni
+WhatsApp-based expert support for doctors with specific clinical queries
+Free refresher and update sessions as I2CAN's curriculum evolves
+Clinic and centre setup support
+Setting up your own aesthetic clinic (for doctors) or cosmetology centre (for non-doctors) is one of the most stressful and confusing things a new practitioner does. I2CAN provides end-to-end setup support, especially valuable for students in tier-3 cities and rural areas where local guidance is scarce. The support includes:
+Detailed setup guidance covered during the course — by the time the course ends, the student knows exactly what steps to take
+Faculty consultation for specific setup queries
+Machine and product recommendations based on budget and treatment portfolio
+Machine and product procurement support through I2CAN's vendor partners — students can buy through I2CAN at competitive prices
+Help in deciding the right set of treatments to introduce in the new centre
+Branding, marketing strategy, and patient acquisition guidance
+Pricing strategy and consultation templates
+How much money is needed to start a clinic or centre?
+This is one of the most common questions, and the honest answer is that it depends on several factors: the city and the area within that city, the size of the setup, which treatments the student wants to offer (which determines the machines needed), and the quality of machines selected. As a rough range, cosmetology setups in India typically need an initial investment of anywhere between INR 2 lakh and INR 15 lakh. For a personalised estimate based on the student's aspirations, the I2CAN counsellor team can be reached at +91-8484951323.
+Job placement assistance
+I2CAN has tie-ups with more than 30 to 50 cosmetology clinic chains across India. The institute provides interview guidance and follows up on student progress. If a student does not clear an interview, the institute helps gather feedback so the student can improve for the next opportunity. This is placement assistance — not a guaranteed placement, because clearing the interview is the student's responsibility, the same way it works in any campus placement.
+Becoming an I2CAN faculty after the course
+Strong alumni can be considered for future faculty roles at I2CAN. This is not automatic — it requires sufficient hands-on experience, demonstrated teaching aptitude, and ongoing commitment. Alumni interested in faculty roles should stay in touch with I2CAN and demonstrate their progress over time.
+PART F — Certification, NSDC, and International Validity
+What certificate do I get from I2CAN?
+Every student who successfully completes an I2CAN course receives an I2CAN certificate in that course. The certificate carries the student's name (as per their submitted ID proof) and reflects their qualification (with 'Dr' prefix for doctors, based on the educational qualification document submitted).
+NSDC certification
+In addition to the I2CAN certificate, students can opt for an NSDC certificate. NSDC stands for National Skill Development Corporation. NSDC is the Government of India body that regulates vocational training under the Skill India Mission. I2CAN has a formal tie-up with NSDC for its courses.
+The NSDC certificate is optional. To obtain it, the student pays a separate NSDC certification fee and appears for the NSDC exam (which can be online or offline depending on the course). On clearing the exam, the student receives the NSDC certificate alongside the I2CAN certificate.
+International validity of the NSDC certificate
+The NSDC certificate is recognised in all G20 nations through the India International Skill Centre (IISC) Network. NSDC promotes Skill India assessment and certification across countries through Government-to-Government and Business-to-Business collaborations.
+Important caveat — international recognition does NOT mean automatic permission to practice. Every country has its own laws and regulations for cosmetology, aesthetic medicine, and trichology practice. Many countries require the practitioner to pass a local exam before they can practice. The NSDC certificate (and indeed no certificate from any institute) gives an exemption from such country-specific exams. However, the I2CAN course content is designed to make the student ready to clear those local exams when they choose to take them.
+University degree — important clarification
+I2CAN does NOT offer university degrees. This is because of how education is structured in India. Formal education in India is regulated by the University Grants Commission (UGC), which oversees all universities. Vocational training, including short-term skill-based courses like cosmetology, aesthetic medicine, trichology, and nutrition, is regulated by the NSDC. I2CAN's courses fall under vocational training, not formal university education. NSDC does not award university degrees, so I2CAN does not either.
+If any other institute claims to offer a university degree for cosmetology, aesthetic medicine, or similar short-term courses, the prospect should carefully verify the credibility of that university. Some low-quality private universities in India do issue such certificates, but their credibility is often questionable. The recommended verification: ask the institute for a sample certificate and validate it directly on the official website of the issuing university.
+Foreign MBBS graduates — eligibility to practice in India
+If a student has done their MBBS from a foreign country (e.g. China, Russia, Ukraine, Kazakhstan, the Philippines), their eligibility to practice in India depends on where their medical school sits in the National Medical Commission (NMC) lists.
+If the country is in NMC List 1, the student can attend I2CAN's course and start practicing all the procedures taught immediately on completion.
+If the country is in NMC List 2, the student can attend I2CAN's course and get the certificate, but they must clear the FMGE (Foreign Medical Graduates Examination) before starting practice in India.
+If the country is not in either list, the student is not eligible to practice in India and should verify their eligibility separately.
+For non-doctors, these NMC rules do not apply — the student can attend any I2CAN non-doctor course and perform all the procedures taught in India.
+Final year medical students and interns
+Final-year medical students and current medical interns CAN attend I2CAN doctor courses (PGDCC, Botox and Fillers, Aesthetic Gynecology) and receive the certificate. However, to actually start practicing the procedures, the student must first complete their internship and register with the relevant Indian medical council (Medical Council of India / National Medical Commission for MBBS, Central Council of Indian Medicine for BAMS, Central Council of Homoeopathy for BHMS, Dental Council of India for BDS). The I2CAN certificate does not exempt the student from these registration requirements — this is government regulation.
+International students enrolling at I2CAN
+International students are welcome at I2CAN. They can enrol in online courses from anywhere, and they can attend hands-on sessions at I2CAN centres in India. The ability to practice in any country after completing the I2CAN course depends entirely on that country's local regulations — the I2CAN certificate does not bypass those country-specific requirements.
+PART G — Frequently Asked Questions
+This section captures the most common questions prospects ask about I2CAN. Each question is written in the way prospects typically phrase it. The AI assistant should match user queries to the closest question and return the corresponding answer. When the answer is not present here, the assistant should use the standard fallback message and direct the prospect to +91-8484951323.
+G.1 — General questions about I2CAN
+Q: What is I2CAN?
+A: I2CAN is a premier vocational training institute in India that specialises in aesthetic medicine, clinical cosmetology, trichology, and nutrition education. The registered company name is I2CAN Education Pvt Ltd. The institute was founded in May 2016 in Pune, Maharashtra.
+Q: Is IICAN the same as I2CAN?
+A: Yes. IICAN and I2CAN refer to the same institute. The original name was IICAN. From early 2024, the standardised name is I2CAN, with the numeral 2 in place of the second I. Some older content still uses IICAN — both names refer to I2CAN Education Pvt Ltd.
+Q: When was I2CAN started?
+A: I2CAN was started in May 2016 in Pune, Maharashtra. It was founded to address the lack of high-quality, affordable, practical education in cosmetology, trichology, aesthetic medicine, and nutrition in India.
+Q: How many students has I2CAN trained?
+A: More than 6,000 students have attended courses at I2CAN since 2016. Approximately 1,200 of them now run their own aesthetic clinics or cosmetology centres across India.
+Q: Where are I2CAN's centres located?
+A: I2CAN has centres in Pune (head office, Maharashtra), Mumbai (Navi Mumbai, Maharashtra), Mathura (Uttar Pradesh, franchise), Hyderabad (Telangana, franchise), Wayanad (Kerala, franchise), and an expanding presence in Vadodara (Gujarat). The head office address is 3rd Floor, Deccan Avenue, Jangali Maharaj Road, above Bata Showroom, Deccan Gymkhana, Pune, Maharashtra 411004.
+Q: How do I contact I2CAN?
+A: The single point of contact for I2CAN is the phone number +91-8484951323. The email is info@iican.in. The website is iican.in.
+Q: What is I2CAN's Google review rating?
+A: I2CAN has approximately 1,075 Google reviews combined across the Pune and Mumbai centres, with an average rating of about 4.9 out of 5.
+Q: Is I2CAN recognised by the government?
+A: Yes. I2CAN is affiliated with NSDC (National Skill Development Corporation) under the Skill India Mission. NSDC certification is valid in G20 nations through the IISC Network. I2CAN is also accredited by IAO, ISO 9001:2015, IAF, Emirates International Accreditation Centre, LMS Assessments, and the International Education Board.
+Q: Does I2CAN offer franchise opportunities?
+A: Yes, I2CAN actively promotes franchise opportunities. The Mathura, Hyderabad, and Wayanad centres are franchise centres. For franchise enquiries, prospects should call +91-8484951323.
+G.2 — General course questions
+Q: What courses does I2CAN offer?
+A: I2CAN offers courses in three main verticals. In cosmetology and aesthetics for doctors: PGDCC (Post Graduate Diploma in Clinical Cosmetology), Certificate in Botox and Fillers, and Certificate in Aesthetic Gynecology. In cosmetology and trichology for non-doctors: ADCT (Advanced Diploma in Cosmetology and Trichology). For both doctors and non-doctors: MMBB (Certificate in Microblading and Micropigmentation) and Certificate in BB Glow Facial. In nutrition and dietetics: DFND (Diploma in Food Nutrition and Dietetics), CND (Advanced Diploma in Clinical Nutrition and Dietetics), and Diploma in Skin Nutrition.
+Q: What is the duration of each course?
+A: I2CAN's courses are short-term courses. The durations are:
+PGDCC classroom: 3 weeks. PGDCC online: 4 weeks (3 weeks online plus 1 week hands-on at an I2CAN centre).
+ADCT classroom: 3 weeks. ADCT online: 4 weeks (3 weeks online plus 1 week hands-on at an I2CAN centre).
+Botox and Fillers: 2 days. MMBB: 4 days. Aesthetic Gynecology: 4 days. BB Glow: 1 day for doctors, 3 days for non-doctors.
+DFND: 6 months (4 months of online lectures plus 2 months of mandatory internship). CND: 2 months online. Skin Nutrition: 1.5 months online.
+Q: What is the mode of instruction?
+A: PGDCC and ADCT are available in both online and classroom formats. Botox and Fillers, MMBB, Aesthetic Gynecology, and BB Glow are classroom only — there is no online version, because these are hands-on skill-based courses. DFND, CND, and Skin Nutrition are online only (DFND also includes a mandatory 2-month in-person internship).
+Q: In which languages are the courses offered?
+A: Courses are primarily delivered in Hindi and English. Regional languages are used at local centres where appropriate — Marathi at the Pune and Mumbai centres, and Telugu at the Hyderabad centre.
+Q: Is the curriculum the same across all I2CAN centres?
+A: Yes. The curriculum is fully standardised across every I2CAN centre. In fact, all PGDCC, ADCT, DFND, CND, and Skin Nutrition batches start and end on the same date and time across all centres — this is to ensure consistent quality regardless of which centre a student attends.
+Q: Can I switch from online to classroom mode?
+A: Yes, subject to seat availability in the classroom batch. For some courses, the classroom fee is higher than the online fee. In that case, the student will need to pay the difference when switching modes.
+Q: Will I receive recorded sessions if I miss a class?
+A: For online batches, recorded content is available. For classroom batches, students who miss a session can rejoin the same session in a future batch — this is part of the unlimited learning policy where applicable.
+Q: What is the batch size?
+A: I2CAN maintains small batches to ensure personalised attention. Batch size rarely exceeds 30 students. This is essential to ensure every student gets personal attention from faculty and adequate hands-on practice on real patients.
+G.3 — Fees, payment, and discounts
+
+Q: What is the fee for PGDCC?
+A: I am not able to share pricing information on chat. Pricing depends on the mode (online or classroom), centre, and any current packages or offers. To get accurate fee information, please call our senior counsellor on +91-8484951323. They will understand your needs and share the exact pricing with you.
+Q: What is the fee for ADCT?
+A: I am not able to share pricing information on chat. Pricing depends on the mode (online or classroom), centre, and any current packages or offers. Please call our senior counsellor on +91-8484951323 for exact pricing.
+Q: What is the fee for the Botox and Fillers course?
+A: I am not able to share pricing information on chat. Please call our senior counsellor on +91-8484951323 for exact pricing.
+Q: What are the course fees? How much do your courses cost?
+A: I am not able to share specific fees on chat. I2CAN offers multiple package options. Our pricing is competitive and includes unlimited learning access for the courses where that applies. For the actual fee structure, please call our senior counsellor on +91-8484951323 — they will discuss your needs and share appropriate pricing.
+Q: Do you offer EMI or instalment options?
+A: Yes. EMI and instalment options are available for many courses. The specific terms depend on the course and current arrangements. Please call +91-8484951323 to get details on EMI options for the course you are interested in.
+Q: Why is your course so costly?
+A: I2CAN is not the cheapest institute in the industry, but it offers the most value for money. Compared to other institutes, I2CAN provides unlimited learning (you can re-attend the course any number of times at no extra cost for PGDCC, ADCT, DFND, CND, and Skin Nutrition), lifetime support, protocol books (which no other Indian institute provides), real-patient hands-on practice, end-to-end clinic setup support, and a 50-plus clinic placement network. Education is a one-time cost — the right institute matters more than a cheap one.
+Q: Do you offer discounts?
+A: I2CAN has standardised discount offers that apply equally to all students. We do not negotiate individual discounts. We believe in providing world-class education without cutting corners after discounts. For information on any current package offers, please call +91-8484951323.
+Q: Are course fees refundable?
+A: No. Once paid, course fees are non-refundable. However, students can change their batch by informing the counsellor team in advance. Students enrolled in PGDCC, ADCT, DFND, CND, or Skin Nutrition can also re-attend the course at no extra cost under the unlimited learning policy.
+Q: Is the online fee different from the classroom fee?
+A: For some courses, yes. The classroom version usually carries a higher fee than the online version because of the in-person hands-on component. For exact figures, please call +91-8484951323.
+G.4 — Eligibility and enrolment
+Q: What qualifications do I need to enrol in your courses?
+A: Each course has its own eligibility criterion aligned with Indian government regulations.
+PGDCC: Doctors only (MBBS, BDS, BAMS, BHMS). Non-doctors are NOT eligible.
+ADCT: 10th pass — open to all.
+Botox and Fillers: BDS and MBBS doctors ONLY. BAMS and BHMS doctors are not eligible.
+Aesthetic Gynecology: Doctors only. BDS doctors are eligible but not ideal because they typically lack a gynec background.
+MMBB and BB Glow: 10th pass — open to all.
+DFND and Skin Nutrition: 10th pass — open to all.
+CND: Medical professionals only.
+Q: Are there age restrictions?
+A: The minimum age to enrol is 18 years. There is no upper age limit. Anyone aged 18 or above with the relevant educational qualification can enrol.
+Q: What documents are required for enrolment?
+A: Two documents are required at enrolment:
+A copy of Aadhaar card or a similar government-issued ID, used to validate the name. The certificate will carry the name exactly as in this ID.
+A copy of the last completed educational qualification. This is used to verify eligibility for the chosen course and to ensure the correct title (such as 'Dr' for doctors) is included on the certificate.
+Q: Can international students enrol at I2CAN?
+A: Yes. International students can enrol in online courses from anywhere and attend hands-on sessions at I2CAN centres in India. However, the ability to practice in India or any other country depends entirely on that country's regulations. The I2CAN certificate does not bypass any country's local exam or licensing requirements. Students outside India should verify what they will be able to practice in their country.
+Q: I am a final-year medical student / I am currently doing my internship. Can I attend the course?
+A: Yes. Final-year medical students and current interns can attend I2CAN doctor courses and receive the certificate. However, to actually start practicing the procedures taught, the student must first complete their internship and register with their respective medical council. This is a government regulation; the I2CAN certificate does not exempt anyone from this registration requirement.
+Q: I did my MBBS from China / Russia / Ukraine / Kazakhstan / the Philippines. Can I attend the course and practice in India?
+A: Foreign MBBS graduates can attend I2CAN's doctor courses and receive the certificate. Whether they can practice in India depends on the National Medical Commission (NMC) list status of their medical school.
+If the country is in NMC List 1, the graduate can attend the course and start practicing all procedures taught immediately on completion.
+If the country is in NMC List 2, the graduate must first clear the FMGE (Foreign Medical Graduates Examination) before starting practice in India.
+If the country is not on either list, the graduate is not eligible to practice in India and should verify their status independently.
+Q: Can I attend the course if I have not completed 10th standard?
+A: No. The minimum eligibility for any I2CAN course (including non-doctor courses) is 10th standard pass.
+Q: I am a non-doctor. Can I attend PGDCC?
+A: No. PGDCC is for doctors only — MBBS, BDS, BAMS, and BHMS. Non-doctors are not eligible for PGDCC. The recommended course for non-doctors is ADCT (Advanced Diploma in Cosmetology and Trichology), which covers the same breadth of topics adapted for non-doctor practice.
+Q: Can I defer my batch?
+A: Yes. Students can defer their batch by up to 6 months after booking. The student should inform their counsellor to reserve the seat for a later batch.
+Q: After booking, can I attend the course later?
+A: Yes. You can defer your enrolment for up to 6 months. Just inform your counsellor in advance to reserve your seat.
+G.5 — Course structure and training
+Q: What is the structure of your courses?
+A: I2CAN's courses combine theoretical learning, hands-on sessions on real patients, business and clinic setup coaching, and lifelong post-course support. The teaching sequence is concept first, then real patient case study, then hands-on practice. During the course, students do extensive hands-on, case studies, and guided sessions so they are ready to work independently by the time the course ends.
+Q: Is there practical training?
+A: Yes. Unlimited hands-on practical training is included in every course (for courses where hands-on applies). Students work on real patients across all procedures taught. The hands-on volume at I2CAN is the highest in the industry.
+Q: How many patients will I get to practice on per procedure?
+A: I2CAN does not commit to a fixed number of patients per procedure because batch volume varies. However, the institute provides the highest hands-on volume in the industry. If a student feels they need more practice in any procedure, they can re-attend the hands-on session in a later batch at no extra cost (subject to the unlimited learning policy for PGDCC, ADCT, DFND, CND, and Skin Nutrition).
+Q: Is 3 weeks enough time to cover everything in PGDCC / ADCT?
+A: Yes. I2CAN has been running these courses for nearly 10 years. With that experience, the institute can commit that 3 weeks is more than sufficient to cover all topics including hands-on training. If a student feels they need more practice, they can re-attend the course at no extra cost under the unlimited learning policy.
+Q: Will I get a student kit?
+A: Yes. A kit tailored to the course is provided to students. The exact contents depend on the course.
+Q: What study material will I receive?
+A: PGDCC and ADCT students receive two pieces of course material: a student manual (covering theory — skin and hair basics, indications, treatment options, products, pharmacology) and a protocol book (covering step-by-step protocols for each procedure plus combination therapies). I2CAN is the only institute in India that provides protocol books. Classroom students receive hard copies. Online students receive soft copies. If an online student wants hard copies, they can pay an additional amount.
+Q: Do you cover pharmacology in your courses?
+A: Yes. PGDCC covers pharmacology relevant to aesthetic practice — including medications used for acne, pigmentation, hair regrowth, and other aesthetic indications. For non-doctor courses like ADCT, prescription pharmacology is covered at an awareness level only, since non-doctors are not allowed to prescribe medications.
+Q: Do you cover products in your courses?
+A: Yes. Both PGDCC and ADCT cover product knowledge in detail — moisturisers, serums, sunscreens, cleansers, shampoos, conditioners, oral supplements, and how to design patient-specific skin and hair routines using these products.
+Q: Do you cover Botox and Fillers in PGDCC?
+A: No. Botox and Fillers are NOT included in PGDCC. They are taught in a separate, specialised 2-day Certificate in Botox and Fillers course, which is open only to MBBS and BDS doctors. Students who want both should enrol in PGDCC plus the Botox and Fillers certificate course.
+Q: Do you cover Aesthetic Gynecology in PGDCC?
+A: No. Aesthetic Gynecology is taught in a separate 4-day Certificate in Aesthetic Gynecology course, open only to doctors. Students who want both should enrol in PGDCC plus the Aesthetic Gynecology certificate course.
+Q: Do you cover Fractional CO2 laser in your courses?
+A: No. Fractional CO2 laser is a high-risk machine that requires advanced experience to operate safely. I2CAN's PGDCC and ADCT are foundational, beginner-friendly courses where teaching fractional CO2 would not be appropriate. Students can pursue advanced training in fractional CO2 once they have built foundational experience in practice. Fractional CO2 is partially covered in the Aesthetic Gynecology course where it is used for intimate area indications.
+Q: Why don't you offer a fellowship?
+A: Fellowships are formal medical training pathways governed by university and medical council frameworks. I2CAN's courses fall under vocational training (NSDC), not formal medical education (UGC). The institute provides industry-leading certificate and diploma programmes with strong post-course support, but it does not award fellowships because it does not operate under the formal medical education framework that grants them.
+G.6 — Hands-on, classroom logistics, online classes
+Q: Will I receive machine training?
+A: Yes. I2CAN demonstrates how to use all relevant machines safely and effectively. Students get hands-on practice with the machines covered in their course.
+Q: What hours do classes run?
+A: Class hours vary by course:
+PGDCC classroom: Monday to Saturday, 9 AM to 5 PM.
+PGDCC online: Monday to Saturday, 3 PM to 5 PM (online lectures), plus 1 week of in-person hands-on.
+ADCT classroom: Monday to Friday, 9 AM to 4 PM.
+MMBB: typically 9 AM to 3 PM.
+Aesthetic Gynecology: typically 9 AM to 4 PM.
+Q: What is provided during classroom courses?
+A: Tea and lunch are provided to classroom students during the course. The centres are state-of-the-art training facilities with the latest aesthetic medicine equipment. Centres are centrally located with public transport access.
+Q: Do you offer accommodation for outstation students?
+A: I2CAN helps outstation students find suitable accommodation close to the centre by sharing options through the counsellor team. However, the accommodation itself is not provided by I2CAN as part of the course. Since every student has different expectations from accommodation, students are advised to find a suitable place themselves based on counsellor guidance.
+Q: What do I need for online classes?
+A: Online students should have a Windows laptop or Android phone, a stable internet connection, a quiet place to attend the session, and Zoom installed. Setup details and links are shared by the counsellor team before the batch starts.
+G.7 — Certification and validity
+Q: Is the certificate nationally and internationally valid?
+A: The NSDC certificate (which is optional and obtained by passing the NSDC exam) is recognised in all G20 nations through the IISC Network. This gives international recognition. However, international recognition does NOT mean automatic permission to practice — every country has its own laws and exams. The I2CAN certificate, like any certificate, does not exempt anyone from such country-specific exams. The course content does prepare students to clear those exams when they choose to take them.
+Q: Is your certificate government-approved?
+A: Yes. I2CAN's NSDC certification is approved under the Skill India Mission, which is a Government of India initiative.
+Q: Will I get a university certificate or degree?
+A: No. I2CAN does NOT issue university certificates or degrees, because I2CAN's courses fall under vocational training (NSDC), not formal education (UGC, which oversees universities). NSDC does not award university degrees. If another institute claims to issue a university degree for similar courses, the prospect should verify the university's credibility by asking for a sample certificate and validating it directly on the university's official website.
+Q: Can I practice abroad after completing the I2CAN course?
+A: Every country has its own rules and regulations for cosmetology and aesthetic practice. Many countries require the practitioner to clear a local exam before starting practice. The I2CAN certificate (and indeed no certificate from any institute) provides exemption from such exams. If any institute claims their certificate lets you bypass these exams, that claim should be treated with caution. After completing the I2CAN course, the student will be well-prepared to clear country-specific exams when they choose to take them.
+Q: Can I practice in [specific country] after completing your course?
+A: I2CAN cannot comment on the rules and regulations of specific foreign countries. The student should check the local regulations of the country they plan to practice in. For more information specific to a country, please call our senior counsellor on +91-8484951323 — they may have additional information.
+G.8 — Career support and outcomes
+Q: What career options do I have after the course?
+A: If you are a doctor, you can start your own aesthetic clinic, add aesthetic procedures to your existing medical practice, or work in established aesthetic clinics as an aesthetic medicine professional. If you are a non-doctor, you can open your own cosmetology centre and perform all the non-injectable procedures taught in the course, or work in an existing aesthetic clinic under a doctor as an aesthetic professional. You can also pursue specialised skills (MMBB, BB Glow) as a freelance or mobile service.
+Q: Can I legally open a clinic or centre after the course?
+A: Yes. If you are a doctor, you can open your own clinic and perform all the procedures taught in your course. If you are a non-doctor, you can open your own cosmetology centre and perform all the non-injectable procedures taught in your course. The course is designed so that everything you learn is something you are legally allowed to perform.
+Q: Do you offer placement support?
+A: Yes. I2CAN provides placement assistance through partnerships with more than 30 to 50 cosmetology clinic chains across India. The institute provides interview guidance and follows up on student feedback. This is structured placement assistance — not a guaranteed placement, because clearing the interview is the student's own responsibility.
+Q: Do you provide internship support?
+A: Yes. Internships are available through I2CAN's own centres and partner clinics, subject to eligibility and availability. For DFND specifically, a 2-month internship is mandatory and is built into the course.
+Q: Will you guide me on pricing and patient handling?
+A: Yes. I2CAN's courses include modules on business setup, pricing of procedures, marketing, and patient communication. Students learn how to price their services, how to communicate with patients, and how to acquire new patients.
+Q: What help do you provide for setting up my own clinic or centre?
+A: I2CAN provides end-to-end support for clinic and centre setup:
+During the course, centre setup is covered in detail, so by the time the course ends, the student knows exactly what steps to take.
+Students can consult their faculty for specific setup queries after the course.
+I2CAN recommends machines and products based on the student's budget and treatment portfolio.
+Machines and products can be procured through I2CAN's vendor partners at competitive prices.
+I2CAN helps the student decide which set of treatments to introduce in the new centre.
+Q: How much money do I need to start my own centre or clinic?
+A: This depends on several factors: which city and area you want your setup in, how big you want it, which treatments you want to perform (which determines the machines needed), and the quality of machines you choose. Cosmetology setups in India typically need an initial investment of anywhere between INR 2 lakh and INR 15 lakh. For a personalised estimate, please call +91-8484951323.
+Q: Will you help me buy machines and products for my clinic?
+A: Yes. I2CAN guides students on what machines to buy, the vendor options, and the products to use. The institute can also make these machines and products available through its vendor partners. This is a key post-course support area.
+Q: What is the salary range for cosmetologists in India?
+A: Cosmetologists in India can earn anywhere between INR 1 lakh and INR 5 lakh per month depending on their qualification, location, type of practice (own clinic vs employed), and patient volume. Per-procedure income is high — typical procedures cost INR 2,000 to INR 15,000 each and take 30 minutes to 1 hour. For more specific guidance on what to expect in your situation, please call +91-8484951323.
+G.9 — Re-attendance and unlimited learning policy
+Q: Can I repeat the course?
+A: Yes for some courses, no for others. PGDCC, ADCT, DFND, CND, and Skin Nutrition can be re-attended any number of times at no additional cost — this is I2CAN's unlimited learning policy. MMBB, Botox and Fillers, Aesthetic Gynecology, and BB Glow are NOT covered by the unlimited learning policy.
+Q: What is the time limit for re-attending the course?
+A: There is NO time limit on re-attendance for the courses covered by the unlimited learning policy (PGDCC, ADCT, DFND, CND, Skin Nutrition). A student can re-attend any future batch, at any time, as long as seats are available. The re-attendance is free of charge.
+Q: Which courses are covered by unlimited learning?
+A: PGDCC, ADCT, DFND, CND, and Skin Nutrition are covered by the unlimited learning policy. MMBB, Botox and Fillers, Aesthetic Gynecology, and BB Glow are NOT covered.
+G.10 — What can and cannot be performed after the course
+Q: What treatments will I be allowed to perform after the course?
+A: You will be legally allowed to perform all the treatments that have been taught to you in the course you completed, provided you meet your professional qualification requirements (medical council registration for doctors, etc.). You should not perform any procedure outside the syllabus without first confirming whether you are legally allowed to do so.
+Q: Can non-doctors perform PRP?
+A: No. PRP (Platelet-Rich Plasma) is an injectable procedure. Indian government regulations restrict injectable procedures to doctors. Non-doctors are not legally allowed to perform PRP, and I2CAN therefore does not teach PRP in its non-doctor courses (ADCT).
+Q: Can non-doctors perform Botox and Fillers?
+A: No. Botox and Fillers are injectable procedures. Indian government regulations restrict these to MBBS and BDS doctors only. Non-doctors are not legally allowed to perform Botox and Fillers, and I2CAN does not teach these to non-doctors.
+Q: Other institutes teach Botox / PRP / Fillers to non-doctors. Why don't you?
+A: Indian government regulations prohibit non-doctors from performing injectable procedures like Botox, Fillers, and PRP. I2CAN strictly follows these regulations to protect its students from legal action. If another institute teaches these procedures to non-doctors, the prospect should carefully consider the legal consequences of performing them after the course. I2CAN cannot comment on why other institutes choose to do this.
+Q: Why are some BAMS / BHMS / BDS doctors facing legal cases?
+A: Some BAMS, BHMS, and BDS doctors face legal issues because they perform procedures outside their scope of legal practice — for example, BAMS or BHMS doctors performing Botox or Fillers (which is restricted to MBBS and BDS). I2CAN ensures students stay compliant by only teaching procedures they are legally allowed to perform under their qualification. This protects students from legal risk throughout their career.
+G.11 — Lifelong support and alumni benefits
+Q: Do you offer lifetime support?
+A: Yes. After completing any course, students get lifetime access to I2CAN's Telegram support group. The institute conducts monthly free knowledge update sessions, monthly case study sessions, sends a quarterly alumni magazine, hosts an Annual Day networking event, and provides WhatsApp-based expert clinical support for doctors. All of this is at no additional cost.
+Q: What ongoing sessions are available after the course?
+A: Monthly free knowledge update sessions on new technologies, machines, and procedures. Monthly case study sessions where senior alumni share success stories and difficult cases. Both are free for alumni.
+Q: Can I become an I2CAN faculty after completing the course?
+A: Yes, this is possible. Becoming a trainer or faculty is more involved than starting a practice — it requires sufficient hands-on experience and demonstrated teaching aptitude over time. Strong alumni who maintain their connection with I2CAN and demonstrate progress can be considered for future faculty roles.
+G.12 — Why choose I2CAN, common objections
+Q: Why should I choose I2CAN?
+A: I2CAN offers the most amount of hands-on experience in the industry, the only unlimited learning policy in the domain (re-attend the course any number of times at no extra cost for the covered courses), free lifetime support after course completion, end-to-end clinic and centre setup support, job and internship assistance, protocol books (the only institute in India that provides these), faculty who actively publish in international journals, and government-recognised NSDC certification. All this at a reasonable cost. Combined with 6,000+ students trained and a 4.9-star Google rating from 1,075+ reviews, I2CAN delivers world-class education with the strongest post-course ecosystem in the field.
+Q: Your centre is too far from my place. Why should I travel?
+A: The travel is a temporary inconvenience for a few weeks, but the learning is something that will serve the student for the rest of their career. The focus should be on the value of the education, not the distance for a few days. Choosing a low-rated institute close by over a high-quality institute slightly far away is like choosing a low-rated local college over a top institute — the long-term return is very different.
+Q: Why is your course only 3 weeks? Other institutes are longer.
+A: I2CAN's course is designed for efficiency — 3 weeks of intensive, hands-on, practical, job-ready training. Many institutes stretch their courses over more weeks but offer less actual hands-on practice and weaker post-course support. The right question to ask is not how long the course is, but how much hands-on experience and how much post-course support it provides. On both those metrics, I2CAN leads the industry.
+Q: Can you compare your course with [competitor institute]?
+A: I2CAN's policy is to never comment on competitor institutes. The institute focuses on its own strengths — unlimited learning, real-patient hands-on, protocol books, lifetime support, NSDC certification, 6,000+ students trained, 4.9-star Google rating from 1,075+ reviews, and end-to-end clinic setup support. Prospects are encouraged to evaluate each institute on its own merits.
+Q: I want to start aesthetic practice. Which course should I do?
+A: It depends on your qualification. If you are an MBBS doctor, the ideal package is PGDCC + Botox and Fillers + Aesthetic Gynecology + MMBB + Skin Nutrition. If you are a BDS doctor, it is PGDCC + Botox and Fillers + MMBB + Skin Nutrition. If you are a BAMS or BHMS doctor, it is PGDCC + Aesthetic Gynecology + MMBB + Skin Nutrition. If you are a non-doctor, it is ADCT + MMBB + BB Glow + Skin Nutrition. For a personalised recommendation and package pricing, please call +91-8484951323.
+Q: Do you have demo videos I can watch?
+A: Yes. Free course demo videos are available on the I2CAN website (iican.in) and on the I2CAN YouTube channel. For specific videos relevant to a course you are considering, please call +91-8484951323 — the team can share the most relevant content for your needs.
+Q: Is aesthetic medicine a good career choice in India?
+A: Yes, aesthetic medicine is one of the fastest-growing fields in healthcare. The benefits include high per-procedure income (typical procedures earn INR 2,000 to INR 15,000 and take 30 minutes to 1 hour), low initial investment (cosmetology clinics typically need INR 2 lakh to INR 15 lakh), no medical emergencies (no midnight calls), a positive working environment (cosmetology patients are happy people pursuing aesthetic goals), and short procedures with low risk. Cosmetologists in India can earn INR 1 lakh to INR 5 lakh per month or more depending on practice scale.
+PART H — Glossary of Terms
+Key terms used in I2CAN's courses and in this knowledge base, with simple definitions for non-medical readers.
+Course abbreviations
+
+Regulatory abbreviations
+
+Procedure and clinical terms
+Cosmetology: the study and application of treatments that enhance physical appearance — primarily skin, hair, and (in some definitions) nails. Cosmetology covers facials, microdermabrasion, chemical peels, laser treatments, hair removal, permanent makeup, and other appearance-focused treatments.
+Aesthetic medicine: a branch of medicine focused on enhancing cosmetic appearance through non-invasive or minimally invasive procedures. Includes Botox, dermal fillers, laser treatments, chemical peels, body contouring, microneedling, and PRP. Often performed by doctors with specialised aesthetic training.
+Trichology: the branch of dermatology concerned with the scientific study of the health of hair and scalp. Covers hair loss, alopecia, scalp conditions, and hair regrowth treatments.
+Dermatology: the medical specialty concerned with diagnosing and treating diseases of the skin, hair, nails, and mucous membranes. Dermatology treats medical conditions like acne, eczema, psoriasis, skin infections, skin cancer, and pigmentation disorders. Dermatologists undergo years of formal medical training and specialisation; I2CAN does not teach dermatology and does not produce dermatologists.
+Indication: the specific problem or concern a patient has that needs treatment. Example: wrinkles are an indication that may be treated with Botox.
+Contraindication: a condition that makes a particular treatment unsafe or unsuitable. Example: pregnancy is a contraindication for many aesthetic procedures.
+Non-invasive procedure: a treatment that does not break the skin or enter the body. Example: laser hair removal.
+Minimally invasive procedure: a treatment that involves limited entry through the skin, such as microneedling or fine-needle injections.
+Botox: brand name for botulinum toxin, an injectable used to temporarily relax muscles and reduce dynamic wrinkles.
+Dermal fillers: injectable gels (commonly based on hyaluronic acid) used to add volume to lips, cheeks, jawline, tear troughs, and other areas.
+PRP: Platelet-Rich Plasma — a treatment that uses concentrated platelets from the patient's own blood to stimulate skin or hair regeneration.
+Mesotherapy: injections of vitamins, minerals, and active ingredients into the skin or scalp to enhance density, hydration, or specific outcomes.
+HIFU: High-Intensity Focused Ultrasound — non-invasive technology that delivers ultrasound energy below the skin surface for tightening and lifting.
+RF (Radio Frequency): non-invasive procedure using radiofrequency energy to heat deeper skin layers, stimulating collagen and improving texture.
+MNRF: Microneedling Radio Frequency — combines microneedling with radiofrequency energy for deeper skin remodelling.
+Chemical peel: a procedure that uses controlled application of acids to remove outer skin layers, treating wrinkles, acne scars, and pigmentation.
+Microneedling: a procedure using fine needles to create controlled micro-injuries in the skin, stimulating collagen production.
+Microblading: a manual semi-permanent makeup technique that creates fine hair-stroke effects on the eyebrows using a hand tool.
+Micropigmentation: a machine-based semi-permanent makeup technique that deposits pigment into the skin for eyebrows, lips, scalp, or other areas.
+BB Glow: a semi-permanent skin treatment that uses microneedling to infuse BB serum (with foundation-like pigments) into the skin for a glowing, even-toned appearance.
+MDA / Microdermabrasion: a non-invasive procedure that exfoliates the outer skin using fine crystals or a diamond tip.
+Hydrafacial: a multi-step facial treatment combining cleansing, exfoliation, extraction, hydration, and antioxidant infusion.
+Glutathione therapy: oral, topical, or IV use of glutathione, an antioxidant, for skin brightening and anti-pigmentation.
+Cauterisation: use of heat or chemicals to remove small skin growths like skin tags, warts, or DPN (dermatosis papulosa nigra).
+Diode laser: a laser used primarily for hair removal.
+Pico laser: a very short-pulse laser used for pigmentation treatment and tattoo removal.
+IPL: Intense Pulsed Light — light-based technology used for pigmentation, hair reduction, and skin texture.
+Dietician vs nutritionist: in India, a registered dietician usually has a formal degree in dietetics and works in clinical or hospital settings. A nutritionist provides advice on nutrition and wellness and may have varied training. I2CAN's DFND course trains students for both roles depending on how they choose to practice.
+Medical Nutrition Therapy (MNT): the use of specific therapeutic diets to manage medical conditions like diabetes, kidney disease, cardiovascular disease, and other clinical conditions. Covered extensively in DFND and CND.
+PART I — Regulatory Context and Who Can Perform What
+This section consolidates regulatory information that is important for accurate counselling. The AI assistant should refer to this section when answering eligibility and practice-scope questions.
+Education category
+Indian education is split into formal education (regulated by the University Grants Commission, UGC) and vocational training (regulated by the National Skill Development Corporation, NSDC, under the Skill India Mission). I2CAN's courses fall under vocational training, not formal education. NSDC does not award university degrees, and so I2CAN does not either.
+Procedures restricted to doctors
+The following procedures are restricted to qualified doctors under Indian regulations:
+All injectable procedures, including Botox, dermal fillers, PRP (Platelet-Rich Plasma), mesotherapy injections, and any other injection-based treatment
+IV-based treatments including IV glutathione therapy
+Any aesthetic gynecology procedure
+Procedures involving prescription medications
+Procedures further restricted to MBBS and BDS only
+The following are restricted further — only MBBS and BDS doctors are eligible. BAMS and BHMS doctors are NOT eligible:
+Botox injections
+Dermal filler injections
+What non-doctors CAN perform
+Non-doctors with the ADCT certification can legally perform a wide range of non-injectable cosmetology and trichology procedures, including:
+Chemical peels (non-prescription strengths)
+Microdermabrasion (MDA)
+Hydrafacial and medicated facials
+Radio frequency (RF) and microneedling radio frequency (MNRF) procedures
+HIFU (non-clinical-strength applications)
+Microneedling (non-injection-based skin needling)
+Diode laser, Pico laser, and IPL based treatments for skin and hair
+Microblading and micropigmentation (with MMBB certification)
+BB Glow facial (with BB Glow certification)
+Cauterisation
+Tattoo removal using laser
+Patient consultation, skin and hair routine design, and product recommendations
+Important: the exact scope can evolve with regulation. Students should always confirm with I2CAN's senior counsellor team on +91-8484951323 if there is any specific procedure they want to confirm they can legally perform.
+How does I2CAN ensure students stay legally safe?
+I2CAN's policy is to teach only what each category of student is legally allowed to perform. This is why:
+PGDCC is restricted to doctors — because it covers procedures only doctors can perform.
+Botox and Fillers is restricted to MBBS and BDS — because the law restricts these injectables to MBBS and BDS practitioners.
+Aesthetic Gynecology is restricted to doctors — because all procedures in that course require a medical qualification.
+ADCT does NOT cover PRP, Botox, Fillers, or any injectable — because non-doctors cannot legally perform these in India.
+This strict alignment with legal scope is one of I2CAN's core ethical commitments. The institute will never teach a procedure to a student category that is not legally permitted to perform it.
+PART J — Contact Information
+
+All contact details
+
+When to share the phone number
+The AI assistant should share the phone number +91-8484951323 in these situations:
+Any pricing question (course fee, package fee, discount amount, EMI amount)
+Any question this knowledge base does not answer
+Any question about specific batch dates or current schedules
+Any question about personalised package recommendations beyond the general guidance in Part C
+Any question about country-specific practice rules outside India
+Any question about clinic setup cost estimates for the user's specific situation
+Franchise enquiries
+At the end of any helpful response, as a natural "to take the next step, call +91-8484951323" closer
+Standard fallback response (use verbatim when outside scope)
+
+Out-of-scope topic categories
+If a user asks about any of the following, the assistant should use the fallback response and direct the user to +91-8484951323:
+Topics unrelated to I2CAN (weather, news, sports, general knowledge, unrelated businesses)
+Personal medical advice or treatment recommendations for the user's own condition
+Specific fees, prices, or discount amounts
+Comparison or commentary on named competitor institutes
+Country-specific practice rules outside India
+Investment, financial, or legal advice
+Anything where the knowledge base does not contain a clear answer
+End of knowledge base.
